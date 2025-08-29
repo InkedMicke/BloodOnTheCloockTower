@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae872c24e4771b42aafa1ff9dc20818, type: 3}
+  m_Name: A_Lavandera
+  m_EditorClassIdentifier: 
+  id: washerwoman
+  displayName: Lavandera
+  team: 0
+  icon: {fileID: 21300000, guid: 7d4ad0ecd42b65e4da9308b167899303, type: 3}
+  abilityText: 
+  reminderTokens:
+  - {fileID: 21300000, guid: 10374641c0daead47941f92549846102, type: 3}
+  - {fileID: 21300000, guid: 9f7f7ab95d1141a469018ae888f63d32, type: 3}
+  oncePerGame: 1
+  hasNightAction: 1

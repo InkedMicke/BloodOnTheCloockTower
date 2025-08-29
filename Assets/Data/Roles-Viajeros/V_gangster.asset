@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae872c24e4771b42aafa1ff9dc20818, type: 3}
+  m_Name: V_gangster
+  m_EditorClassIdentifier: 
+  id: gangster
+  displayName: Gangster
+  team: 4
+  icon: {fileID: 21300000, guid: 0d4ae97934335534383c4a906ae97763, type: 3}
+  abilityText: "\xABUna vez por d\xEDa puedes matar a uno de tus vecinos vivos si
+    el otro vecino vivo lo acepta.\xBB"
+  reminderTokens: []
+  reminderTokenSprites: []
+  oncePerGame: 0
+  hasNightAction: 0

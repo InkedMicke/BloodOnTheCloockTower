@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae872c24e4771b42aafa1ff9dc20818, type: 3}
+  m_Name: V_barista
+  m_EditorClassIdentifier: 
+  id: barista
+  displayName: Barista
+  team: 4
+  icon: {fileID: 21300000, guid: 8fefc979cdf5d6f48a668b9afe6198c9, type: 3}
+  abilityText: "\xABCada noche, hasta el anochecer, 1) un jugador se vuelva sobrio,
+    sano y obtiene informaci\xF3n verdadera, o, 2) su habilidad funciona dos veces.
+    \xC9l descubre cu\xE1l.\xBB"
+  reminderTokens:
+  - {fileID: 21300000, guid: b1824959d2e56d443b064bcd634691f5, type: 3}
+  - {fileID: 21300000, guid: 8b2d1e20df26d19409fafeb796d43809, type: 3}
+  - {fileID: 21300000, guid: 1a8b848e8f57ded4ba2dc52cac803efc, type: 3}
+  oncePerGame: 0
+  hasNightAction: 1

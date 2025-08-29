@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae872c24e4771b42aafa1ff9dc20818, type: 3}
+  m_Name: A_Pitonisa
+  m_EditorClassIdentifier: 
+  id: fortune_teller
+  displayName: Pitonisa
+  team: 0
+  icon: {fileID: 21300000, guid: 6a78a286a2080694fb96a7a1b52c3632, type: 3}
+  abilityText: 
+  reminderTokens:
+  - {fileID: 21300000, guid: 543ccfab49eaae24d9d169c0042b030d, type: 3}
+  oncePerGame: 0
+  hasNightAction: 1

@@ -1,0 +1,31 @@
+{
+  "scriptName": "Trouble Brewing (plantilla)",
+  "roles": [
+    "washerwoman",
+    "librarian",
+    "investigator",
+    "chef",
+    "mayor",
+    "ravenkeeper",
+    "empath",
+    "undertaker",
+    "slayer",
+    "monk",
+    "fortune_teller",
+    "soldier",
+    "virgin",
+  
+    "drunk",
+    "butler",
+    "recluse",
+    "saint",
+
+    "baron",
+    "poisoner",
+    "scarlet_woman",
+    "spy",
+
+    "imp"
+  ],
+  "nightOrder": []
+}

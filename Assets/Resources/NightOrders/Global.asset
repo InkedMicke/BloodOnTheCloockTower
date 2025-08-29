@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fec3af86775cbd840a9204d426be1f25, type: 3}
+  m_Name: Global
+  m_EditorClassIdentifier: 
+  firstNightAll:
+  - {fileID: 11400000, guid: 95e62c7ae725cc64cbc6318690f475f9, type: 2}
+  - {fileID: 11400000, guid: 750628682b6ee94418a83aad87880cbd, type: 2}
+  - {fileID: 11400000, guid: d0ca7bf8ba03de7458fe45e51edd29a6, type: 2}
+  - {fileID: 11400000, guid: dd07a51548327b0499b8ff7f3fb67177, type: 2}
+  - {fileID: 11400000, guid: a4f59765f1db35c45b57abd37f755e0e, type: 2}
+  - {fileID: 11400000, guid: f366187f24f952e419be2c625b086b62, type: 2}
+  - {fileID: 11400000, guid: 7663cfbceafcc1148a32a8574b6135ed, type: 2}
+  - {fileID: 11400000, guid: 9acdf864134186745886a00a8ad03ff0, type: 2}
+  - {fileID: 11400000, guid: 6a9289c71c4a8284cb00082be651c7b2, type: 2}
+  - {fileID: 11400000, guid: 5a182602e84ae3e4fb61d9af0c804e57, type: 2}
+  - {fileID: 11400000, guid: 419f15d04d16b69489f2d489d722509a, type: 2}
+  - {fileID: 11400000, guid: f88ff40b2d8bc22498449674a5ebeb1c, type: 2}
+  - {fileID: 11400000, guid: d9b2cce24e9635d49b36b0955e626bae, type: 2}
+  - {fileID: 11400000, guid: 35471a77465f79a47baf97fc3871ecc7, type: 2}
+  - {fileID: 11400000, guid: 7ef77ca907e07f643b2e88e78eb3559a, type: 2}
+  otherNightsAll:
+  - {fileID: 11400000, guid: 07192130ec5abb14b9ee3fac2b9182f9, type: 2}
+  - {fileID: 11400000, guid: 91490266f6375e243a389a7556890c93, type: 2}
+  - {fileID: 11400000, guid: 1ec8ac738f5917244b90224aa75f8542, type: 2}
+  - {fileID: 11400000, guid: 2184f5967c20033418f71850d4efffbe, type: 2}
+  - {fileID: 11400000, guid: bc88e79ac18ed124bb238d9e4b3a459b, type: 2}
+  - {fileID: 11400000, guid: b5413b17811c3e543ab9983a7f55d869, type: 2}
+  - {fileID: 11400000, guid: 9c51c3e4983cddd4d9c2bfa2b743011a, type: 2}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae872c24e4771b42aafa1ff9dc20818, type: 3}
+  m_Name: V_harlot
+  m_EditorClassIdentifier: 
+  id: harlot
+  displayName: Meretriz
+  team: 4
+  icon: {fileID: 21300000, guid: c7bca8a8236f42d41bde23002cd61f4c, type: 3}
+  abilityText: "\xABCada noche*, elige a un jugador vivo: si est\xE1 de acuerdo,
+    descubres su personaje, pero ambos pod\xE9is morir.\xBB"
+  reminderTokens:
+  - {fileID: 21300000, guid: 07daaae79cad9cf4d91fdd0a15af2e21, type: 3}
+  - {fileID: 21300000, guid: 1951eb4923cc648498f97d02217fcbc5, type: 3}
+  oncePerGame: 0
+  hasNightAction: 1

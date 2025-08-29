@@ -1,0 +1,23 @@
+{
+  "scriptName": "Bad Moon Rising (plantilla)",
+  "roles": [
+    "exorcist",
+    "innkeeper",
+    "gossip",
+    "sailor",
+    "tea_lady",
+    "professor",
+    "courtier",
+    "chambermaid",
+    "luna_outsider1",
+    "luna_outsider2",
+    "luna_outsider3",
+    "poeg_minion",
+    "assassin_minion",
+    "gunslinger_minion",
+    "po_demon",
+    "zombuul_demon",
+    "fang_gu_demon"
+  ],
+  "nightOrder": []
+}

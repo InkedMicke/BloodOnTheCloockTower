@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae872c24e4771b42aafa1ff9dc20818, type: 3}
+  m_Name: V_bonecollector
+  m_EditorClassIdentifier: 
+  id: bonecollector
+  displayName: Coleccionista de Huesos
+  team: 4
+  icon: {fileID: 21300000, guid: 432c2c6113f78d64eb3c9b3d8a854843, type: 3}
+  abilityText: "\xABUna vez por partida, por la noche*, elige a un jugador muerto:
+    recupera su habilidad hasta el anochecer.\xBB"
+  reminderTokens:
+  - {fileID: 21300000, guid: f527d7348b1237b46ac28f688c352383, type: 3}
+  - {fileID: 21300000, guid: e8280fca01cf93243a3cde0ff3b2f8c4, type: 3}
+  oncePerGame: 1
+  hasNightAction: 0
